@@ -38,3 +38,7 @@ gradle :module:assembleDebug
 
 `testapp`は、各方式の選択画面を開いて結果をログに出す確認用アプリです。
 `xposed-stubs`は、コンパイルにだけ使うXposed APIの宣言で、APKには入りません。
+
+## ライセンス
+
+[MIT](LICENSE)

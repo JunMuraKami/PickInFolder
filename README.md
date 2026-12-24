@@ -38,3 +38,7 @@ gradle :module:assembleDebug
 
 `testapp` is a small app that opens each kind of picker and logs the result.
 `xposed-stubs` contains compile-only declarations of the Xposed API and is not packaged in the APK.
+
+## License
+
+[MIT](LICENSE)
