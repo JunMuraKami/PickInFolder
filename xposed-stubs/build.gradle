@@ -1,0 +1,8 @@
+// コンパイルにだけ使う宣言。実体は端末の LSPosed が用意するので APK には入れない
+apply plugin: 'com.android.library'
+android {
+    namespace 'de.robv.android.xposed'
+    compileSdk 34
+    defaultConfig { minSdk 30 }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

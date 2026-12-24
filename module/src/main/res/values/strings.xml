@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">PickInFolder</string>
+    <string name="about">Replaces the Android photo picker with a folder browser in the apps you select.</string>
+</resources>
