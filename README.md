@@ -4,6 +4,14 @@
 
 An LSPosed module that replaces the Android photo picker with a folder browser in the apps you select.
 
+## Background
+
+The Android photo picker shows recent photos from all folders in a single list. If you keep your images organized in folders, finding the right one means scrolling through everything else.
+
+The app decides which picker to open, and Android has no obvious setting to change it. On some devices even the older method (`GET_CONTENT`), which used to open the file browser, now opens the photo picker for images.
+
+PickInFolder redirects both to the system file browser, so you can go straight to the folder you want.
+
 ## Requirements
 
 - Android 11 or later
