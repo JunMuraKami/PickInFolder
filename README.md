@@ -2,21 +2,11 @@
 
 [日本語](README.ja.md)
 
-An Xposed/LSPosed (Vector) module that replaces the Android photo picker
-with the system file browser in any app you choose, so you can pick
-images by browsing folders instead of scrolling through every photo on
-the device.
-
-## Background
-
-The Android photo picker shows recent photos from all folders in a
-single list. If you keep your images organized in folders, finding the
-right one means scrolling through everything else.
-
-The app decides which picker to open, and Android has no obvious setting
-to change it. On some devices even the older method (`GET_CONTENT`),
-which used to open the file browser, now opens the photo picker for
-images. PickInFolder redirects both.
+An Xposed/LSPosed (Vector) module that lets you pick images by browsing
+folders in any app you choose. Recent Android versions increasingly open
+the photo picker, which mixes photos from every folder into one list,
+even for apps that used to open the file browser. PickInFolder brings
+back the earlier behavior by opening the system file browser instead.
 
 ## What it hooks
 
