@@ -13,7 +13,7 @@ Android 15（HyperOS、LSPosed 2.2.3）とAndroid 16（カスタムROM、Vector 
 
 ## 使い方
 
-1. APKを入れて、LSPosedで**PickInFolder**を有効にします。
+1. [Releases](https://github.com/JunMuraKami/PickInFolder/releases)のAPKを入れて、LSPosedで**PickInFolder**を有効にします。
 2. 使いたいアプリにチェックを入れます。システムフレームワークを選んでも効きません。
 3. そのアプリを強制停止して、開き直します。
 

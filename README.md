@@ -13,7 +13,7 @@ Tested on Android 15 (HyperOS, LSPosed 2.2.3) and Android 16 (custom ROM, Vector
 
 ## Usage
 
-1. Install the APK and enable **PickInFolder** in LSPosed.
+1. Install the APK from [Releases](https://github.com/JunMuraKami/PickInFolder/releases) and enable **PickInFolder** in LSPosed.
 2. Tick the apps you want to change. Ticking the system framework has no effect.
 3. Force stop those apps and open them again.
 

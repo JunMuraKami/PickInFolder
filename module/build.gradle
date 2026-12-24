@@ -1,4 +1,9 @@
 apply plugin: 'com.android.application'
+
+// リリース署名: -PsigningFile=<keystore.properties の場所>（鍵はリポジトリに入れない）
+def signing = new Properties()
+if (project.hasProperty('signingFile')) file(signingFile).withInputStream { signing.load(it) }
+
 android {
     namespace 'org.pickinfolder'
     compileSdk 34
@@ -9,6 +14,21 @@ android {
         versionCode 3
         versionName '1.2.0'
     }
+    signingConfigs {
+        release {
+            if (signing.storeFile) {
+                storeFile file(signing.storeFile)
+                storePassword signing.storePassword
+                keyAlias signing.keyAlias
+                keyPassword signing.storePassword
+            }
+        }
+    }
+    buildTypes {
+        release { if (signing.storeFile) signingConfig signingConfigs.release }
+    }
+    // Google Play 向けの暗号化された依存情報ブロックを APK に入れない
+    dependenciesInfo { includeInApk = false }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
 dependencies { compileOnly project(':xposed-stubs') }
